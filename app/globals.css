@@ -49,3 +49,13 @@
   --font-size-lg: 17px;  --font-size-xl: 20px;
   --font-size-2xl: 24px; --font-size-3xl: 30px;
 }
+/* 隐藏 Netlify 免费版推广浮层 HUD */
+#nl-hud-frame,
+#nl-badge-frame,
+#nl-badge,
+#nl-card,
+#nl-mini,
+[class^="nl-"],
+[class*=" nl-"] {
+  display: none !important;
+}
